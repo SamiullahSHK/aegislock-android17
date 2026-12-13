@@ -39,8 +39,6 @@ Actual security and privacy guarantees depend on the implemented features and th
 - Platform: Android
 - Target: Android 17
 - Project: AegisLock
-- Language: [Add your programming language]
-- Architecture: [Add your architecture]
 
 🚀 Development Status
 
